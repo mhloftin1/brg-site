@@ -1,0 +1,31 @@
+{
+  "show": {
+    "title": "The Panhandle Lege Brief",
+    "subtitle": "What the Texas Legislature is doing that lands in the Panhandle",
+    "description": "A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.",
+    "site": "https://bowierg.com",
+    "base": "https://bowierg.com/podcast",
+    "author": "Bowie Research Group",
+    "owner_name": "Matt Loftin",
+    "owner_email": "m.loftin@bowierg.com",
+    "language": "en-us",
+    "category": "News",
+    "subcategory": "Politics",
+    "explicit": "false",
+    "image": "cover.jpg",
+    "copyright": "Bowie Research Group LLC"
+  },
+  "episodes": [
+    {
+      "date": "2026-12-01",
+      "title": "Panhandle Lege Brief, December 1, 2026",
+      "file": "audio/2026-12-01.mp3",
+      "bytes": 2230091,
+      "seconds": 279,
+      "published": "2026-12-01T07:30:00-06:00",
+      "youtube": "https://youtu.be/mp99KGn1Do8",
+      "summary": "A TXP study says Texas data centers will pay $5.1 billion a year in local property tax by 2028 while cities and counties abate about 70 percent of what they could collect (Texas Tribune, Dec. 1). Lubbock votes on the region's first data-center zoning rules and a water reservation fee of about $2,264 a month at 100,000 gallons a day (Lubbock Lights, Nov. 30). Today is the Senate Bill 8 deadline for every sheriff with a jail to hold a 287(g) agreement with ICE (Texas Tribune and KERA, Dec. 1). Comptroller-elect Sarah Eckhardt's team scores Don Huffines' rule changes at up to $7.5 billion for the next budget (Texas Tribune, Nov. 25).",
+      "sources": "The Texas Tribune, Lubbock Lights, KERA News, Texas Public Radio"
+    }
+  ]
+}

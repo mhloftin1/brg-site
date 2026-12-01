@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>The Panhandle Lege Brief</title>
+    <link>https://bowierg.com/podcast/</link>
+    <atom:link href="https://bowierg.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>Bowie Research Group LLC</copyright>
+    <description>A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</description>
+    <itunes:subtitle>What the Texas Legislature is doing that lands in the Panhandle</itunes:subtitle>
+    <itunes:summary>A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</itunes:summary>
+    <itunes:author>Bowie Research Group</itunes:author>
+    <itunes:owner>
+      <itunes:name>Matt Loftin</itunes:name>
+      <itunes:email>m.loftin@bowierg.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bowierg.com/podcast/cover.jpg"/>
+    <image>
+      <url>https://bowierg.com/podcast/cover.jpg</url>
+      <title>The Panhandle Lege Brief</title>
+      <link>https://bowierg.com/podcast/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Politics"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:locked>yes</podcast:locked>
+    <lastBuildDate>Tue, 01 Dec 2026 07:30:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Lege Brief, December 1, 2026</title>
+      <link>https://youtu.be/mp99KGn1Do8</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 07:30:00 -0600</pubDate>
+      <description>A TXP study says Texas data centers will pay $5.1 billion a year in local property tax by 2028 while cities and counties abate about 70 percent of what they could collect (Texas Tribune, Dec. 1). Lubbock votes on the region's first data-center zoning rules and a water reservation fee of about $2,264 a month at 100,000 gallons a day (Lubbock Lights, Nov. 30). Today is the Senate Bill 8 deadline for every sheriff with a jail to hold a 287(g) agreement with ICE (Texas Tribune and KERA, Dec. 1). Comptroller-elect Sarah Eckhardt's team scores Don Huffines' rule changes at up to $7.5 billion for the next budget (Texas Tribune, Nov. 25). Sources: The Texas Tribune, Lubbock Lights, KERA News, Texas Public Radio.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-01.mp3" length="2230091" type="audio/mpeg"/>
+      <itunes:duration>00:04:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
