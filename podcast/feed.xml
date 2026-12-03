@@ -5,7 +5,7 @@
      xmlns:atom="http://www.w3.org/2005/Atom"
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>The Panhandle Lege Brief</title>
+    <title>The Panhandle Legislative Brief</title>
     <link>https://bowierg.com/podcast/</link>
     <atom:link href="https://bowierg.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
@@ -18,10 +18,10 @@
       <itunes:name>Matt Loftin</itunes:name>
       <itunes:email>m.loftin@bowierg.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://bowierg.com/podcast/cover.jpg"/>
+    <itunes:image href="https://bowierg.com/podcast/cover-legislative.jpg"/>
     <image>
-      <url>https://bowierg.com/podcast/cover.jpg</url>
-      <title>The Panhandle Lege Brief</title>
+      <url>https://bowierg.com/podcast/cover-legislative.jpg</url>
+      <title>The Panhandle Legislative Brief</title>
       <link>https://bowierg.com/podcast/</link>
     </image>
     <itunes:category text="News">

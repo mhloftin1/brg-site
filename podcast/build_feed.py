@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build feed.xml and index.html for The Panhandle Lege Brief from episodes.json.
+"""Build feed.xml and index.html for The Panhandle Legislative Brief from episodes.json.
 
 Usage, from the podcast/ folder of the bowierg.com repo:
     python3 build_feed.py
@@ -99,7 +99,7 @@ page = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Panhandle Lege Brief | Bowie Research Group</title>
+<title>{html.escape(show['title'])} | Bowie Research Group</title>
 <meta name="description" content="{html.escape(show['subtitle'])}. A weekday brief from Bowie Research Group, Amarillo, Texas.">
 <link rel="alternate" type="application/rss+xml" title="{html.escape(show['title'])}" href="{html.escape(base)}/feed.xml">
 <style>
@@ -122,7 +122,7 @@ page = f"""<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/index.html">Home</a><a href="/work.html">Work</a><a href="/workshops.html">Workshops</a><a href="/podcast/">Lege Brief</a><a href="/contact.html">Talk to Us</a></nav>
+  <nav><a href="/index.html">Home</a><a href="/work.html">Work</a><a href="/workshops.html">Workshops</a><a href="/podcast/">Legislative Brief</a><a href="/contact.html">Talk to Us</a></nav>
   <header>
     <img src="{html.escape(show['image'])}" alt="{html.escape(show['title'])} cover">
     <div>

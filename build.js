@@ -37,7 +37,7 @@ function navHTML(activePage) {
       <li><a href="${BASE_PATH}/index.html">Home</a></li>
       <li><a href="${BASE_PATH}/work.html">Work</a></li>
       <li><a href="${BASE_PATH}/workshops.html">Workshops</a></li>
-      <li><a href="${BASE_PATH}/podcast/">Lege Brief</a></li>
+      <li><a href="${BASE_PATH}/podcast/">Legislative Brief</a></li>
       <li><a href="${BASE_PATH}/contact.html" class="nav-cta">Talk to Us</a></li>
     </ul>
   </div>
