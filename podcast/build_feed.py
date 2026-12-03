@@ -29,7 +29,7 @@ items = []
 for e in eps:
     url = f"{base}/{e['file']}"
     link = e.get("youtube") or f"{base}/#ep-{e['date']}"
-    desc = e["summary"] + f" Sources: {e['sources']}."
+    desc = e["summary"] + f" Sources: {e['sources']}." + " " + show.get("ai_note", "")
     items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
       <link>{escape(link)}</link>
@@ -91,7 +91,7 @@ for e in eps:
         <p class="meta">{d} · {int(e['seconds'])//60} min{yt}</p>
         <audio controls preload="none" src="{html.escape(e['file'])}"></audio>
         <p>{html.escape(e['summary'])}</p>
-        <p class="meta">Sources: {html.escape(e['sources'])}</p>
+        <p class="meta">Sources: {html.escape(e['sources'])}. {html.escape(show.get("ai_note", ""))}</p>
       </article>""")
 
 page = f"""<!DOCTYPE html>
