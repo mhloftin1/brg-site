@@ -9,6 +9,11 @@ on:
     - cron: "17 13 * * 1-5"   # 7:17 AM Central (CST)
     - cron: "47 15 * * 1-5"   # 9:47 AM Central, catches a late run
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - podcast/sync_youtube.py
+      - .github/workflows/lege-brief-feed.yml
 
 permissions:
   contents: write
@@ -32,6 +37,13 @@ jobs:
         run: |
           python -m pip install --quiet --upgrade yt-dlp
           sudo apt-get install -y -qq ffmpeg > /dev/null
+
+      - name: Smoke test (on a change to this workflow or the script)
+        if: github.event_name == 'push'
+        run: |
+          python -m yt_dlp --no-warnings -f bestaudio -x --audio-format mp3 \
+            -o /tmp/smoke.%(ext)s https://www.youtube.com/watch?v=mOGJFWX53io
+          ls -la /tmp/smoke.mp3
 
       - name: Add new episodes
         working-directory: podcast
