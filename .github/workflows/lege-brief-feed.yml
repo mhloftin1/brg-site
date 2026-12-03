@@ -42,7 +42,7 @@ jobs:
         if: github.event_name == 'push'
         run: |
           python -m yt_dlp --no-warnings -f bestaudio -x --audio-format mp3 \
-            -o /tmp/smoke.%(ext)s https://www.youtube.com/watch?v=mOGJFWX53io
+            -o '/tmp/smoke.%(ext)s' https://www.youtube.com/watch?v=mOGJFWX53io
           ls -la /tmp/smoke.mp3
 
       - name: Add new episodes
