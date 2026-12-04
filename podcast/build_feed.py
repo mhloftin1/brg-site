@@ -143,7 +143,7 @@ page = f"""<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/index.html">Home</a><a href="/work.html">Work</a><a href="/workshops.html">Workshops</a><a href="/podcast/">Legislative Brief</a><a href="/contact.html">Talk to Us</a></nav>
+  <nav><a href="/index.html">Home</a><a href="/work.html">Work</a><a href="/workshops.html">Workshops</a><a href="/podcast/">Legislative Brief</a><a href="/conversations/">Conversations</a><a href="/contact.html">Talk to Us</a></nav>
   <header>
     <img src="{html.escape(show['image'])}" alt="{html.escape(show['title'])} cover">
     <div>
