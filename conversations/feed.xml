@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Bowie Research Group Conversations with Matt Loftin</title>
+    <link>https://bowierg.com/conversations/</link>
+    <atom:link href="https://bowierg.com/conversations/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>Bowie Research Group LLC</copyright>
+    <description>Matt Loftin of Bowie Research Group sits down with the people building businesses and organizations in Amarillo and the Texas Panhandle: how they got here, how they do the work, and what they have learned along the way. Recorded at JCSB Studios in Amarillo.</description>
+    <itunes:subtitle>Matt Loftin talks with the people building businesses and organizations in Amarillo and the Texas Panhandle</itunes:subtitle>
+    <itunes:summary>Matt Loftin of Bowie Research Group sits down with the people building businesses and organizations in Amarillo and the Texas Panhandle: how they got here, how they do the work, and what they have learned along the way. Recorded at JCSB Studios in Amarillo.</itunes:summary>
+    <itunes:author>Bowie Research Group</itunes:author>
+    <itunes:owner>
+      <itunes:name>Matt Loftin</itunes:name>
+      <itunes:email>m.loftin@bowierg.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bowierg.com/conversations/cover.jpg"/>
+    <image>
+      <url>https://bowierg.com/conversations/cover.jpg</url>
+      <title>Bowie Research Group Conversations with Matt Loftin</title>
+      <link>https://bowierg.com/conversations/</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:locked>yes</podcast:locked>
+    <podcast:person role="host" img="https://bowierg.com/conversations/host.jpg">Matt Loftin</podcast:person>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:00 -0600</lastBuildDate>
+    <item>
+      <title>Natalia Weatherly on Trust, Referrals and Buying a Home in Amarillo</title>
+      <link>https://bowierg.com/conversations/#ep-1</link>
+      <guid isPermaLink="false">bowierg-conversations-001</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:00 -0600</pubDate>
+      <description>Matt Loftin sits down with Natalia Weatherly, a bilingual real estate agent with Moreland Real Estate Group, for the first episode recorded at JCSB Studios in Amarillo. A part-time social media job turned into six and a half years in real estate, and nearly all of her business now comes by referral. She explains why experience and vendor relationships protect a client when a closing gets tight, how speaking Spanish helps families new to the country trust the process, and what she tells first-time buyers about must-haves, budgets and buying while rates are high. 0:00 Welcome to JCSB Studios 0:58 From a social media job to real estate 2:02 Enactus at West Texas A&amp;M and why who you know matters 3:41 What to look for in a realtor 5:02 Why not let your cousin sell your house? 6:11 The plumber who saved a Friday closing 8:10 The problems clients never hear about 9:13 Serving Spanish-speaking buyers 10:07 The 80 percent must-haves list 11:23 Open concepts and the feeling of home 12:55 Paint colors, resale and what really matters 15:14 Buying while rates are high 17:33 Why clients hire her Natalia Weatherly is a bilingual (English and Spanish) real estate agent with Moreland Real Estate Group in Amarillo. Recorded at JCSB Studios in Amarillo. Bowie Research Group figures out what your business actually needs, then builds it: bowierg.com</description>
+      <content:encoded><![CDATA[<p>Matt Loftin sits down with Natalia Weatherly, a bilingual real estate agent with Moreland Real Estate Group, for the first episode recorded at JCSB Studios in Amarillo. A part-time social media job turned into six and a half years in real estate, and nearly all of her business now comes by referral. She explains why experience and vendor relationships protect a client when a closing gets tight, how speaking Spanish helps families new to the country trust the process, and what she tells first-time buyers about must-haves, budgets and buying while rates are high.</p><ul><li>0:00 Welcome to JCSB Studios</li><li>0:58 From a social media job to real estate</li><li>2:02 Enactus at West Texas A&amp;M and why who you know matters</li><li>3:41 What to look for in a realtor</li><li>5:02 Why not let your cousin sell your house?</li><li>6:11 The plumber who saved a Friday closing</li><li>8:10 The problems clients never hear about</li><li>9:13 Serving Spanish-speaking buyers</li><li>10:07 The 80 percent must-haves list</li><li>11:23 Open concepts and the feeling of home</li><li>12:55 Paint colors, resale and what really matters</li><li>15:14 Buying while rates are high</li><li>17:33 Why clients hire her</li></ul><p>Natalia Weatherly is a bilingual (English and Spanish) real estate agent with Moreland Real Estate Group in Amarillo.</p><p>Recorded at JCSB Studios in Amarillo. Bowie Research Group figures out what your business actually needs, then builds it: bowierg.com</p>]]></content:encoded>
+      <enclosure url="https://bowierg.com/conversations/audio/001-natalia-weatherly.mp3" length="14054051" type="audio/mpeg"/>
+      <itunes:duration>00:19:31</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:episode>1</podcast:episode>
+      <podcast:person role="host" img="https://bowierg.com/conversations/host.jpg">Matt Loftin</podcast:person>
+      <podcast:person role="guest">Natalia Weatherly</podcast:person>
+    </item>
+  </channel>
+</rss>
