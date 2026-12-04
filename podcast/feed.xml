@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Thu, 03 Dec 2026 06:06:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:30:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 4, 2026</title>
+      <link>https://youtu.be/cXg7cYbyoXk</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:00 -0600</pubDate>
+      <description>The Texas Supreme Court denied Alan Blaylock's petition in the Fort Worth House District 93 race but said the Secretary of State may decide whether Ericka Lomick is eligible to serve (Fort Worth Star-Telegram and FOX 4, December 3). Only six of more than 400 data-center developers agreed to let ERCOT publish their water, power and noise numbers, so ERCOT will drop exact locations and try to publish by January (Texas Tribune and Community Impact, December 3). The Texas Water Development Board approved $580 million in one-time water grants to 18 systems, none in the Panhandle, and asked lawmakers to require groundwater districts to plan for drought (TWDB releases and board memos, December 3). Comptroller Don Huffines refused Comptroller-elect Sarah Eckhardt's request to pause rule changes and wrote that she has no lawful authority (The Texan, December 3). School voucher applications for 2027-28 open December 8 (Texas Tribune, December 3). HB 1366 would require every county that employs a jailer or dispatcher to adopt a paid mental health leave policy (Texas Legislature Online, filed December 3). Get ahead of this: SB 480 (Rehmet) would create a paid parental leave program at the Texas Workforce Commission funded by a 0.15 percent contribution on all wages from every employer with one or more employees, as filed (Texas Legislature Online, filed December 3). Sources: Fort Worth Star-Telegram, FOX 4, Community Impact, The Texas Tribune, The Texan, Texas Water Development Board, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-04.mp3" length="1583712" type="audio/mpeg"/>
+      <itunes:duration>00:04:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Lege Brief, December 3, 2026</title>
       <link>https://youtu.be/mOGJFWX53io</link>
