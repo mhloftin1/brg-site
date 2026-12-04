@@ -109,6 +109,17 @@ page = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(show['title'])} | Bowie Research Group</title>
 <meta name="description" content="{html.escape(show['subtitle'])}. A weekday brief from Bowie Research Group, Amarillo, Texas.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bowie Research Group">
+<meta property="og:title" content="{html.escape(show['title'])}">
+<meta property="og:description" content="{html.escape(show['subtitle'])}. A short weekday brief from Bowie Research Group in Amarillo. Follow on Spotify, Apple Podcasts or YouTube.">
+<meta property="og:url" content="{html.escape(base)}/">
+<meta property="og:image" content="{html.escape(base)}/{html.escape(show['image'])}">
+<meta property="og:image:width" content="3000">
+<meta property="og:image:height" content="3000">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{html.escape(show['title'])}">
+<meta name="twitter:image" content="{html.escape(base)}/{html.escape(show['image'])}">
 <link rel="alternate" type="application/rss+xml" title="{html.escape(show['title'])}" href="{html.escape(base)}/feed.xml">
 <style>
   body{{font-family:Arial,Helvetica,sans-serif;margin:0;color:#1B3A5C;background:#fff;line-height:1.5}}
