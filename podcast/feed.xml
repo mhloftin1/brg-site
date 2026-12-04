@@ -10,17 +10,17 @@
     <atom:link href="https://bowierg.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Bowie Research Group LLC</copyright>
-    <description>A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</description>
+    <description>A short brief every weekday morning, plus a week in review every Saturday, from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</description>
     <itunes:subtitle>What the Texas Legislature is doing that lands in the Panhandle</itunes:subtitle>
-    <itunes:summary>A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</itunes:summary>
+    <itunes:summary>A short brief every weekday morning, plus a week in review every Saturday, from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.</itunes:summary>
     <itunes:author>Bowie Research Group</itunes:author>
     <itunes:owner>
       <itunes:name>Matt Loftin</itunes:name>
       <itunes:email>m.loftin@bowierg.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://bowierg.com/podcast/cover-legislative.jpg"/>
+    <itunes:image href="https://bowierg.com/podcast/cover-2026-12.jpg"/>
     <image>
-      <url>https://bowierg.com/podcast/cover-legislative.jpg</url>
+      <url>https://bowierg.com/podcast/cover-2026-12.jpg</url>
       <title>The Panhandle Legislative Brief</title>
       <link>https://bowierg.com/podcast/</link>
     </image>

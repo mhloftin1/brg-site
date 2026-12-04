@@ -2,7 +2,7 @@
   "show": {
     "title": "The Panhandle Legislative Brief",
     "subtitle": "What the Texas Legislature is doing that lands in the Panhandle",
-    "description": "A short weekday brief from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.",
+    "description": "A short brief every weekday morning, plus a week in review every Saturday, from Bowie Research Group in Amarillo on what the Texas Legislature is doing that lands in the Panhandle, with the source and date on every item. Reporters sat in the rooms and read the filings. We read their work and add the Panhandle. Narration is produced with AI tools from a script written at Bowie Research Group.",
     "site": "https://bowierg.com",
     "base": "https://bowierg.com/podcast",
     "author": "Bowie Research Group",
@@ -12,7 +12,7 @@
     "category": "News",
     "subcategory": "Politics",
     "explicit": "false",
-    "image": "cover-legislative.jpg",
+    "image": "cover-2026-12.jpg",
     "copyright": "Bowie Research Group LLC",
     "ai_note": "Narrated with an AI voice from a script written at Bowie Research Group.",
     "listen": [

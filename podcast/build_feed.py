@@ -108,11 +108,11 @@ page = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(show['title'])} | Bowie Research Group</title>
-<meta name="description" content="{html.escape(show['subtitle'])}. A weekday brief from Bowie Research Group, Amarillo, Texas.">
+<meta name="description" content="{html.escape(show['subtitle'])}. Weekday mornings plus a Saturday week in review, from Bowie Research Group, Amarillo, Texas.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bowie Research Group">
 <meta property="og:title" content="{html.escape(show['title'])}">
-<meta property="og:description" content="{html.escape(show['subtitle'])}. A short weekday brief from Bowie Research Group in Amarillo. Follow on Spotify, Apple Podcasts or YouTube.">
+<meta property="og:description" content="{html.escape(show['subtitle'])}. Weekday mornings plus a Saturday week in review, from Bowie Research Group in Amarillo. Follow on Spotify, Apple Podcasts or YouTube.">
 <meta property="og:url" content="{html.escape(base)}/">
 <meta property="og:image" content="{html.escape(base)}/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -148,8 +148,8 @@ page = f"""<!DOCTYPE html>
     <img src="{html.escape(show['image'])}" alt="{html.escape(show['title'])} cover">
     <div>
       <h1>{html.escape(show['title'])}</h1>
-      <p class="meta">{html.escape(show['subtitle'])}. Every weekday morning through the 90th session.</p>
-      <p class="cta">Follow the show and it shows up every weekday morning:</p>
+      <p class="meta">{html.escape(show['subtitle'])}. Every weekday morning, plus a week in review every Saturday, through the 90th session.</p>
+      <p class="cta">Follow the show and it shows up every weekday morning and every Saturday:</p>
 {listen_html}
     </div>
   </header>
