@@ -94,6 +94,14 @@ for e in eps:
         <p class="meta">Sources: {html.escape(e['sources'])}. {html.escape(show.get("ai_note", ""))}</p>
       </article>""")
 
+# subscribe buttons: show["listen"] in episodes.json; an entry with an empty url (not live yet) is skipped
+links = [l for l in show.get("listen", []) if l.get("url")]
+if not links:
+    links = [{"name": "RSS feed", "url": "feed.xml"}]
+listen_html = '      <div class="sub">\n' + "\n".join(
+    f'        <a class="{"pri" if l.get("primary") else ""}" href="{html.escape(l["url"])}">{html.escape(l["name"])}</a>'
+    for l in links) + "\n      </div>"
+
 page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -116,6 +124,8 @@ page = f"""<!DOCTYPE html>
   .ep{{padding:18px 0;border-bottom:1px solid #B0BEC5}}
   audio{{width:100%;margin:8px 0}}
   .sub a{{display:inline-block;margin:6px 10px 0 0;padding:8px 14px;border:1px solid #2E75B6;border-radius:6px;color:#2E75B6;text-decoration:none;font-size:14px}}
+  .sub a.pri{{background:#1B3A5C;border-color:#1B3A5C;color:#fff;font-weight:bold}}
+  .cta{{margin:10px 0 0;font-size:14px;font-weight:bold}}
   footer{{margin-top:40px;padding-top:16px;border-top:1px solid #B0BEC5;color:#666;font-size:13px}}
   a{{color:#2E75B6}}
 </style>
@@ -128,16 +138,15 @@ page = f"""<!DOCTYPE html>
     <div>
       <h1>{html.escape(show['title'])}</h1>
       <p class="meta">{html.escape(show['subtitle'])}. Every weekday morning through the 90th session.</p>
-      <div class="sub">
-        <a href="feed.xml">RSS feed</a>
-        <a href="https://www.youtube.com/channel/UC9xrzpAU8GHgDfgeFVwkqsw">YouTube</a>
-        <a href="https://www.linkedin.com/company/bowie-research-group/">LinkedIn</a>
-      </div>
+      <p class="cta">Follow the show and it shows up every weekday morning:</p>
+{listen_html}
     </div>
   </header>
   <p>{html.escape(show['description'])}</p>
   <h2>Episodes</h2>
 {chr(10).join(rows)}
+  <h2>Follow the show</h2>
+{listen_html}
   <footer>Bowie Research Group LLC · Amarillo, Texas · <a href="mailto:{html.escape(show['owner_email'])}">{html.escape(show['owner_email'])}</a></footer>
 </div>
 </body>

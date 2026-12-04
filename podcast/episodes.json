@@ -14,7 +14,44 @@
     "explicit": "false",
     "image": "cover-legislative.jpg",
     "copyright": "Bowie Research Group LLC",
-    "ai_note": "Narrated with an AI voice from a script written at Bowie Research Group."
+    "ai_note": "Narrated with an AI voice from a script written at Bowie Research Group.",
+    "listen": [
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/show/5OuBkn7IOzzFwbGZs4k5gc",
+        "primary": true
+      },
+      {
+        "name": "Apple Podcasts",
+        "url": "https://podcasts.apple.com/us/podcast/id6842662520",
+        "primary": true
+      },
+      {
+        "name": "Amazon Music",
+        "url": "",
+        "primary": false
+      },
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/channel/UC9xrzpAU8GHgDfgeFVwkqsw",
+        "primary": false
+      },
+      {
+        "name": "Facebook",
+        "url": "https://www.facebook.com/PanhandleLegislativeBrief",
+        "primary": false
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/company/bowie-research-group/",
+        "primary": false
+      },
+      {
+        "name": "RSS feed",
+        "url": "feed.xml",
+        "primary": false
+      }
+    ]
   },
   "episodes": [
     {
