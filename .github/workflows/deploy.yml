@@ -14,12 +14,14 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+env:
+  # One artifact name per attempt, so "Re-run failed jobs" never finds two
+  # artifacts called github-pages (the Dec 5, 2026 second-attempt failure).
+  PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
+
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,15 +38,49 @@ jobs:
       - name: Build site
         run: npm run build
 
+      - name: Stage site
+        # Same files as before (repo root + built /work/ pages), minus
+        # node_modules and git metadata, so the artifact is small and
+        # registers quickly.
+        run: |
+          mkdir _site
+          tar --exclude=./.git --exclude=./.github --exclude=./node_modules --exclude=./_site -cf - . | tar -xf - -C _site
+          du -sh _site
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload the entire repo root (static files + built /work/ pages)
-          path: '.'
+          name: ${{ env.PAGES_ARTIFACT }}
+          path: _site
 
+  # Deploy runs as its own job, after the build job has finished, so the
+  # artifact is registered before deploy-pages asks for it. Asking in the
+  # same job right after the upload is what produced
+  # 'No artifacts named "github-pages" were found' on Dec 3 to 5, 2026.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
