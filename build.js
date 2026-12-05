@@ -69,6 +69,11 @@ const scriptsHTML = `<script>
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>`;
 
+// Escape text for use inside an HTML attribute (meta tags).
+function escAttr(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
 function postPageHTML(post) {
   const tagSpan = post.tags.map(t => t).join(' · ');
   return `<!DOCTYPE html>
@@ -77,6 +82,19 @@ function postPageHTML(post) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${post.title} | Bowie Research Group</title>
+<meta name="description" content="${escAttr(post.summary)}">
+<link rel="canonical" href="https://bowierg.com/work/${post.slug}.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bowie Research Group">
+<meta property="og:title" content="${escAttr(post.title)}">
+<meta property="og:description" content="${escAttr(post.summary)}">
+<meta property="og:url" content="https://bowierg.com/work/${post.slug}.html">
+<meta property="og:image" content="https://bowierg.com/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escAttr(post.title)}">
+<meta name="twitter:image" content="https://bowierg.com/images/og-card.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="${BASE_PATH}/favicon.svg">
@@ -222,6 +240,19 @@ function workFeedHTML(posts) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Work | Bowie Research Group</title>
+<meta name="description" content="Case studies and practice notes from Bowie Research Group: what we found, what we built, and what held up after we left.">
+<link rel="canonical" href="https://bowierg.com/work.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bowie Research Group">
+<meta property="og:title" content="Work | Bowie Research Group">
+<meta property="og:description" content="Case studies and practice notes from Bowie Research Group: what we found, what we built, and what held up after we left.">
+<meta property="og:url" content="https://bowierg.com/work.html">
+<meta property="og:image" content="https://bowierg.com/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Work | Bowie Research Group">
+<meta name="twitter:image" content="https://bowierg.com/images/og-card.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="${BASE_PATH}/favicon.svg">

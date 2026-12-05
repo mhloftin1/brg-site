@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found | Bowie Research Group</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/index.html" class="nav-logo">Bowie Research Group</a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/work.html">Work</a></li>
+      <li><a href="/workshops.html">Workshops</a></li>
+      <li><a href="/podcast/">Legislative Brief</a></li>
+      <li><a href="/conversations/">Conversations</a></li>
+      <li><a href="/contact.html" class="nav-cta">Talk to Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<div class="contact-header">
+  <div class="container">
+    <h1>That page isn&rsquo;t here.</h1>
+    <p class="header-sub">It may have moved, or the link may be old. These will get you where you were going.</p>
+    <p style="margin-top:1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap;">
+      <a href="/index.html" style="color:inherit;">Home</a>
+      <a href="/work.html" style="color:inherit;">Work</a>
+      <a href="/workshops.html" style="color:inherit;">Workshops</a>
+      <a href="/podcast/" style="color:inherit;">Legislative Brief</a>
+      <a href="/conversations/" style="color:inherit;">Conversations</a>
+      <a href="/contact.html" style="color:inherit;">Talk to Us</a>
+    </p>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-brand">Bowie Research Group LLC · Amarillo, Texas</div>
+  <div class="footer-tagline">Research-driven consulting for businesses with unique problems.</div>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/company/bowie-research-group/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:m.loftin@bowieRG.com">Email</a>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
