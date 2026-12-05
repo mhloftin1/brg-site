@@ -884,7 +884,8 @@
   }
 
   /* Mobile overlay arrows on carousel */
-  .ws-mobile-arrows {
+  .ws-mobile-arrows,
+  .ws-mobile-arrow {
     display: none;
   }
 
