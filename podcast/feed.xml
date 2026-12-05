@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Fri, 04 Dec 2026 05:30:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:37:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief: Week in Review, December 5, 2026</title>
+      <link>https://youtu.be/8kAt1OoH9gg</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 05:37:00 -0600</pubDate>
+      <description>Two rulebooks for big power users: the state worked on ERCOT's large-load rules, which do not bind Xcel Energy's territory, while Xcel Energy's own large load tariff is a contested case at the PUC, Docket 60332, with Amarillo a party (The Texas Dispatch, Dec. 2 and 3; Texas Tribune, Dec. 3; KFDA, Sept. 28; Amarillo Ledger, Dec. 1). Who decides on a data center: Lubbock postponed the region's first data center zoning rules 6 to 1 to January 26 while filed bills would hand the decision to cities and counties (Lubbock Lights and KCBD, Dec. 1; Texas Tribune, Dec. 1; Texas Legislature Online). County money comes with new strings: the Senate Bill 8 deadline passed, ten Panhandle counties are on the state grant list, and new conditions and duties were announced or filed (Fox San Antonio, Dec. 1; Texas Comptroller, read Dec. 2; Houston Public Media, Dec. 2). Water: the Water Development Board approved about $580 million in grants to 18 systems, none in the Panhandle, and asked that groundwater districts plan for drought (TWDB, Dec. 3; Texas Water Intelligence, Dec. 2). Get ahead of this: SB 292 (Perry, with Sparks), as filed, would require every water and sewer utility to keep its control system off the Internet by September 1, 2029 (filed Nov. 9, per Texas Legislature Online). Sources: The Texas Tribune, Lubbock Lights, KCBD, The Texas Dispatch, the Amarillo Ledger, KFDA, Fox San Antonio, Houston Public Media, Texas Water Intelligence, the Texas Water Development Board, the Texas Comptroller, the Sunset Advisory Commission, the White House, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-05.mp3" length="6955880" type="audio/mpeg"/>
+      <itunes:duration>00:14:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 4, 2026</title>
       <link>https://youtu.be/cXg7cYbyoXk</link>
