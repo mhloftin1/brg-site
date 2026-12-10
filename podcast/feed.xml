@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Wed, 09 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:54:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 10, 2026</title>
+      <link>https://youtu.be/iZQ9324YHaA</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 04:54:00 -0600</pubDate>
+      <description>Today: Amarillo's City Council adopted 1,000-foot child safety zones for registered sex offenders 5-0 and tabled the Westover Village rezoning; its legislative priorities vote is still unreported (High Plains Pundit, Dec 9; KAMR, Dec 8, updated Dec 9). Senate Republicans re-elected Tan Parker caucus chair, with Bryan Hughes vice chair and Kevin Sparks second vice chair (The Texan, Dec 8). ERCOT's board approved a 3,200 megawatt limit on load lost after a single failure; it does not bind Xcel Energy's Panhandle territory (ERCOT, Dec 8). Lubbock holds a second hearing on a 90-day data-center pause (Lubbock Lights, Dec 9). Comptroller Don Huffines hired Nate Schatzline as voucher program adviser (Texas Tribune, Dec 9). Get ahead of this: SB 511 (Hall) would bar state and local incentives for solar, wind and battery storage projects, as filed (Texas Legislature Online, Dec 9). Sources: High Plains Pundit, KAMR, The Texan, Lubbock Lights, the Texas Tribune, ERCOT, Randall County, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-10.mp3" length="1960481" type="audio/mpeg"/>
+      <itunes:duration>00:04:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 9, 2026</title>
       <link>https://youtu.be/uHk-NsOM6_4</link>
