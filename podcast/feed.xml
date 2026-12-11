@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Thu, 10 Dec 2026 04:54:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 11, 2026</title>
+      <link>https://youtu.be/QZVqW_75WyQ</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 04:55:00 -0600</pubDate>
+      <description>Lubbock's council votes 4-2 on first reading for a 90-day data-center moratorium; a second vote Jan. 12 needs six of seven (KCBD via Fox 34, Dec. 10; Lubbock Lights). ERCOT's report: data centers could use 25.8 GW in 2027 and more than 180 GW by 2032, with about $214 billion in expected public assistance; ERCOT only, not Xcel Energy's territory (Texas Tribune and ERCOT, Dec. 10). Lt. Gov.-elect Vikki Goodwin backs repealing the data-center sales tax exemption (Texas Tribune, Dec. 10). Google is the registered owner and operator of the Roman data center tied to Deaf Smith County, and SB 293 as filed ends existing exemptions (Texas Comptroller and Deaf Smith County, read Dec. 10; Texas Dispatch and Texas Policy Research, Nov. 10). Potter County votes Dec. 14 on joining Amarillo's expanded TIRZ No. 2 (Potter County agenda, Dec. 8). Get ahead of this: HB 730 (Vincent Perez) on large loads outside ERCOT, as filed (Texas Legislature Online, filed Nov. 9). Sources: KCBD, Fox 34, Lubbock Lights, The Texas Tribune, The Texas Dispatch, ERCOT, Texas Comptroller, Deaf Smith County, Potter County, Texas Policy Research, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-11.mp3" length="2594734" type="audio/mpeg"/>
+      <itunes:duration>00:05:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 10, 2026</title>
       <link>https://youtu.be/iZQ9324YHaA</link>
