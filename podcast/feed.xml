@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Fri, 11 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief: Week in Review, December 12, 2026</title>
+      <link>https://youtu.be/U8zfrk24Z8U</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 -0600</pubDate>
+      <description>The first official count of data centers on the ERCOT grid arrived, and it is the developers' own: 25.8 gigawatts projected for 2027, about 28 percent of the grid's record, and about $214 billion in expected public assistance; none of it covers Xcel Energy's territory (ERCOT, Dec. 10; Texas Tribune, Dec. 10; Community Impact, Nov. 20 and Dec. 11; KCBD via Fox 34, Dec. 10). Water: the Senate water committee, chaired by Sen. Charles Perry with Sen. Kevin Sparks as vice chair, made 18 recommendations, one of which tracks SB 266 on city utility revenue transfers, which reaches Amarillo (Texas Senate interim report, letter dated Dec. 1; City of Amarillo agenda packet, read Dec. 7; Texas Farm Bureau, Dec. 6; Texas and Southwestern Cattle Raisers Association, Dec. 4; Panhandle Groundwater Conservation District agenda, Dec. 4). The handover became official: the state canvass was signed Dec. 4, the caucuses chose officers, and three legislative seats have no election date (Texas Secretary of State, Dec. 4; Texas Tribune, Dec. 4, 5 and 7; The Texan, Dec. 8 and 9; Dallas Morning News, Dec. 10; KAMR, Dec. 8). Amarillo adopted its 2027-2028 legislative priorities, Potter County votes Dec. 14 on the expanded reinvestment zone, and Fermi America's state nuclear award of up to $50 million depends on an agreement signed by Jan. 6 (Amarillo Ledger, Dec. 10; Fermi America, Dec. 10; Randall County agenda, read Dec. 9). Get ahead of this: HB 1394 (Anchía) would repeal HB 2127, the 2023 state preemption law, as filed (Texas Legislature Online, filed Dec. 7). Corrections to the Dec. 7, 9, 10 and 11 episodes are included. Sources: The Texas Tribune, The Texan, Community Impact, the Dallas Morning News, KCBD, Fox 34, KAMR, the Amarillo Ledger, ERCOT, the Texas Senate, the Texas Secretary of State, the Texas Comptroller, the City of Amarillo, Potter, Randall and Deaf Smith counties, the Panhandle Groundwater Conservation District, the Sunset Advisory Commission, the Texas Association of Counties, Texas Farm Bureau, the Texas and Southwestern Cattle Raisers Association, Fermi America, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-12.mp3" length="8800592" type="audio/mpeg"/>
+      <itunes:duration>00:18:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 11, 2026</title>
       <link>https://youtu.be/QZVqW_75WyQ</link>
