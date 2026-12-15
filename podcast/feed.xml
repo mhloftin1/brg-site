@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Mon, 14 Dec 2026 04:56:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:57:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 15, 2026</title>
+      <link>https://youtu.be/J9d9C_V0QSU</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 04:57:00 -0600</pubDate>
+      <description>Administrative law judges recommend Xcel Energy's 765 kilovolt line from Randall County to New Mexico, with a final order due by Dec. 23 (PUC Docket 59818, Nov. 19). Landowners on the Potter to Beckham line have until Dec. 21 to ask to intervene (PUC Docket 60479, Dec. 9). The PUC meets Thursday, Dec. 17, on Xcel Energy's large load tariff and an ERCOT transmission cost rule (PUC agenda; Texas Tribune, Dec. 14). Randall County holds its reinvestment zone hearing today (High Plains Pundit, Dec. 14). 103 Texas House members ask for faster work on screwworm (Texas Tribune, Dec. 14), and Del Rio may reopen to Mexican cattle Jan. 25 (Texas Dispatch, Dec. 14). Greenbelt Lake is 4.1 percent full (Water Data for Texas, Dec. 14). Get ahead of this: SB 34 (Zaffirini), county zoning for large data centers, as filed (Texas Legislature Online, filed Nov. 9). Sources: Texas Tribune, Texas Dispatch, High Plains Pundit, Public Utility Commission of Texas, Water Data for Texas, Panhandle Groundwater Conservation District, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-15.mp3" length="2642799" type="audio/mpeg"/>
+      <itunes:duration>00:05:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 14, 2026</title>
       <link>https://youtu.be/0nwOre9-BaU</link>
