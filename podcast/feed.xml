@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Tue, 15 Dec 2026 04:57:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 16, 2026</title>
+      <link>https://youtu.be/SdgYwZVuPZU</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 04:55:00 -0600</pubDate>
+      <description>A correction: no decision date is set for Xcel Energy's 765 kilovolt line from Randall County to New Mexico (PUC Docket 59818, Nov. 20 memo). ERCOT stops its study of two large Panhandle transmission plans and moves them into Batch Zero (ERCOT notice, Dec. 14; Texas Dispatch, Dec. 15). Randall County tables a $1.94 billion wind and solar reinvestment zone; next hearing Jan. 26 (High Plains Pundit, Dec. 15). The PUC's draft report asks lawmakers for stronger landowner rights on power lines (PUC Project 58847, Dec. 10). Amarillo's $928.5 million wastewater request ranks 111th on the state list (Texas Water Development Board, Oct. 1). The Sunset Commission approves almost 100 recommendations for the state health agency (KERA, Dec. 15). Get ahead of this: HB 587 (Money), county permits for certain industrial facilities, as filed (Texas Legislature Online, filed Nov. 9). Sources: Texas Dispatch, High Plains Pundit, KERA, ERCOT, Public Utility Commission of Texas, Texas Water Development Board, Texas Transportation Commission, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-16.mp3" length="2576971" type="audio/mpeg"/>
+      <itunes:duration>00:05:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 15, 2026</title>
       <link>https://youtu.be/J9d9C_V0QSU</link>
