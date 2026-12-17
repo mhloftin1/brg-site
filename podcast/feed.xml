@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Wed, 16 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:56:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 17, 2026</title>
+      <link>https://youtu.be/u0iq3SKD7OA</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 04:56:00 -0600</pubDate>
+      <description>Cross Texas Transmission told ERCOT it holds 3,560 megawatts of firm large load in the Panhandle, mostly data centers, and named the sites (ERCOT planning meeting slides, July 21). Xcel Energy's large load tariff is sent to the State Office of Administrative Hearings (PUC Docket 60332, Dec. 15). Monday, Dec. 21 is the deadline to ask to join the Potter to Beckham power line case; no county or city is on the filings list (PUC Docket 60479, Dec. 15 order, list read Dec. 17). A hearing this morning on permits to move groundwater for Amarillo and Greenbelt (Panhandle Groundwater Conservation District, Dec. 17 agenda). Sales tax rule changes and what they cost the state and cities (CBS Texas, Dec. 13; Texas Municipal League, Dec. 4; Texas Observer, Dec. 16). Get ahead of this: HB 529 (Bhojani), data center water reporting, as filed (Texas Legislature Online, filed Nov. 9). Sources: CBS Texas, Texas Observer, Texas Dispatch, ERCOT, Cross Texas Transmission, Public Utility Commission of Texas, Panhandle Groundwater Conservation District, Water Data for Texas, Texas Municipal League, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-17.mp3" length="2601839" type="audio/mpeg"/>
+      <itunes:duration>00:05:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 16, 2026</title>
       <link>https://youtu.be/SdgYwZVuPZU</link>
