@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Thu, 17 Dec 2026 04:56:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:54:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 18, 2026</title>
+      <link>https://youtu.be/a4X8tASfLco</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 04:54:00 -0600</pubDate>
+      <description>The Public Utility Commission adopts its ERCOT transmission cost rule for large loads, 85 percent of contracted capacity for 15 years, a rule that does not bind Xcel Energy's territory (The Center Square, Dec. 18). Monday is the last day to join the Potter to Beckham power line case, and no county or city has filed (PUC Docket 60479, Dec. 18). The Panhandle State Hospital in Amarillo is more than halfway built (Texas Dispatch, Dec. 17). An Attorney General opinion says Hood County cannot impose a moratorium on industrial development (National Law Review, Dec. 17). Region 16's teacher childcare academies are full in seven Panhandle districts (Texas Tribune, Dec. 17). Get ahead of this: HB 457 (Tepper), tighter appraisal caps, as filed (Texas Legislature Online, filed Nov. 9). Sources: The Center Square, Texas Tribune, Texas Dispatch, National Law Review, Public Utility Commission of Texas, Texas Health and Human Services Commission, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-18.mp3" length="2503201" type="audio/mpeg"/>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 17, 2026</title>
       <link>https://youtu.be/u0iq3SKD7OA</link>
