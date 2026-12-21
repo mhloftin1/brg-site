@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Sat, 19 Dec 2026 04:57:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 21, 2026</title>
+      <link>https://youtu.be/MDmlTEZQuDc</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 -0600</pubDate>
+      <description>The comptroller's office now puts the data center sales tax exemption at nearly $6.6 billion for 2027 and 2028, and SB 293 would repeal it (Texas Tribune, Dec. 19). Nine Panhandle cities denied Xcel Energy's large load tariff, and Xcel Energy asked the PUC to review eleven cities' denials, five in the Panhandle; this corrects Saturday's count of three (PUC Docket 60332 and city minutes, read Dec. 20). Today is the deadline to join the Potter to Beckham line case, with 75 filings and no county or city as of this morning (PUC Docket 60479, read Dec. 21). The High Plains water district hears wider well spacing rules Jan. 12 (HPWD draft and notice, read Dec. 20). Potter County approved its TIRZ No. 2 addendum 5 to 0 on Dec. 14 (Amarillo Ledger, Dec. 20). Get ahead of this: SB 292 (Perry, Sparks) on water and sewer utility cybersecurity, as filed (Texas Legislature Online). Sources: Texas Tribune, Amarillo Ledger, Public Utility Commission of Texas, High Plains Underground Water Conservation District, City of Dalhart, City of Borger, City of Dimmitt, City of Hereford, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-21.mp3" length="2495678" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief: Week in Review, December 19, 2026</title>
       <link>https://youtu.be/HdYXV4rztFk</link>
