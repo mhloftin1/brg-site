@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:59:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 22, 2026</title>
+      <link>https://youtu.be/Pr2ytTzd0ms</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 04:59:00 -0600</pubDate>
+      <description>Randall County approves a $400 million energy storage abatement and tables a large wind and solar zone (Randall County Commissioners Court minutes, Dec. 15). ERCOT resumes energizing audited base-load data centers and sets a firm Jan. 29 deadline for developers; ERCOT rules do not bind Xcel Energy's territory (Texas Dispatch, Dec. 21). Xcel Energy names Javier Fernandez president of its Texas and New Mexico company from Jan. 1 (Xcel Energy, Dec. 17). The state owes $19.1 million in license plate reader grants to cities and counties, and Austin sues over a streaming tax rule that would cost local governments $83.8 million (Texas Tribune, Dec. 21). The HD-93 special election is set for Feb. 2 (Texas Tribune, Dec. 21). Get ahead of this: HB 729 (Vincent Perez) would cap tax abatements at 10 years, as filed (Texas Legislature Online). Sources: Texas Tribune, Texas Dispatch, Randall County, Xcel Energy, Public Utility Commission of Texas, City of Childress, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-22.mp3" length="2523054" type="audio/mpeg"/>
+      <itunes:duration>00:05:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 21, 2026</title>
       <link>https://youtu.be/MDmlTEZQuDc</link>
