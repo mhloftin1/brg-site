@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Tue, 22 Dec 2026 04:59:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 23, 2026</title>
+      <link>https://youtu.be/gPf9YLylFWA</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 04:55:00 -0600</pubDate>
+      <description>The State Office of Administrative Hearings sets a Jan. 14 prehearing conference in Xcel Energy's large load tariff case, with motions and a mediation statement due Jan. 12 (hearings office order, Dec. 22). The TCEQ holds a public meeting on Fermi America's power plant air permit Jan. 4 at Panhandle High School, with a draft permit written (TCEQ notice, Dec. 1). Fourteen Panhandle cities and water suppliers ask for about $124.5 million in state water grants, and Amarillo seeks a $60 million wastewater design loan (Texas Water Development Board documents, read Dec. 22). Of 67 property tax bills, 31 cut taxes for particular owners and one has the state cover the cost (Texas Dispatch, Dec. 22). Permian producers pitch treated oilfield water to data centers as Sen. Perry's committee expects produced water bills (Texas Tribune, Dec. 22). Get ahead of this: HB 435 (Carl Tepper) would require groundwater districts to post meeting recordings online, as filed (Texas Legislature Online). Sources: Texas Dispatch, Texas Tribune, State Office of Administrative Hearings, Public Utility Commission of Texas, Texas Commission on Environmental Quality, Texas Water Development Board, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-23.mp3" length="2496305" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 22, 2026</title>
       <link>https://youtu.be/Pr2ytTzd0ms</link>
