@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Wed, 23 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:54:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 24, 2026</title>
+      <link>https://youtu.be/DRHiRSxZgL0</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 04:54:00 -0600</pubDate>
+      <description>Today: Xcel Energy asks the Public Utility Commission to review 22 more cities' denials of its large load tariff, 13 of them in the Panhandle (PUC docket filing, Dec. 23). The 20 percent appraisal limit on non-homestead property ends Dec. 31; HB 1536 and HJR 91 by Rep. Jeff Barry would restore it from the 2028 tax year (Texas Dispatch, Dec. 23). The HD-61 hand recount confirms Rep. Keresa Richardson's win by five votes (Community Impact, Dec. 23). ERCOT moves its data center power decision to October (Texas Tribune, Dec. 23). Get ahead of this: SB 480 by Sen. Taylor Rehmet would create a paid parental leave program with an employer contribution, as filed (Texas Legislature Online). Sources: The Texas Dispatch, Community Impact, The Texas Tribune, Public Utility Commission of Texas, Collin County Elections Department, Senate Committee on Local Government, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-24.mp3" length="2544788" type="audio/mpeg"/>
+      <itunes:duration>00:05:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 23, 2026</title>
       <link>https://youtu.be/gPf9YLylFWA</link>
