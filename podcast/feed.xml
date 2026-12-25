@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Thu, 24 Dec 2026 04:54:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:59:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 25, 2026</title>
+      <link>https://youtu.be/P1mDb2gPfYw</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 04:59:00 -0600</pubDate>
+      <description>Today: The Texas Transportation Commission's Minute Order 117357 clears right of way buying for Loop 335 in Potter County from FM 1719 to US 87 (Texas Transportation Commission, Dec 16, 2026). The same meeting awarded about $18.9 million in Potter, Randall and Childress county road contracts (Texas Transportation Commission, Dec 16, 2026). The county judges' association asks for limited county authority over data centers and battery storage, including setbacks, sound standards and a water impact statement (County Judges and Commissioners Association of Texas, Oct 7, 2026). ERCOT's interim plan could order data centers with backup power off the grid in a level two emergency; none qualify yet, and it does not bind Xcel Energy's territory (Texas Dispatch, Dec 24, 2026). Get ahead of this: HB 1339 (Spiller) would set seven-day deletion and warrant rules for license plate reader data, as filed (Texas Legislature Online, Dec 2, 2026). Sources: The Texas Dispatch, the Texas Transportation Commission, the County Judges and Commissioners Association of Texas, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-25.mp3" length="2121813" type="audio/mpeg"/>
+      <itunes:duration>00:04:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 24, 2026</title>
       <link>https://youtu.be/DRHiRSxZgL0</link>
