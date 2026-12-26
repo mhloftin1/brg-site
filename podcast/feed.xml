@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Fri, 25 Dec 2026 04:59:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief: Week in Review, December 26, 2026</title>
+      <link>https://bowierg.com/podcast/#ep-2026-12-26</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 04:55:00 -0600</pubDate>
+      <description>This week: Thirty-three cities against one tariff: Xcel Energy asked the Public Utility Commission to review 33 cities' denials of its large load tariff, 18 of them in the Panhandle, and the hearings office set a Jan. 14 prehearing conference; the ERCOT rules do not bind Xcel Energy's territory (PUC Docket 60332, Dec. 22 and 23; Xcel Energy investor presentation, Oct. 29). The 20 percent appraisal limit on business and rental property expires Dec. 31, with about $315 million of first-year value held back in eleven Panhandle appraisal districts, and no bill we have seen covers 2027 (Senate Local Government Committee interim report, read Dec. 23; Texas Dispatch, Dec. 22 and 23; Dallas Express, Dec. 1). The outgoing comptroller adopted three sales tax rules effective Jan. 11, his office now puts the data center sales tax exemption at about $6.6 billion for 2027 and 2028, and $19.1 million in license plate reader grants is unpaid (comptroller release, Dec. 23; Texas Tribune, Dec. 19 and 21; Texas Register, Nov. 20). Money on paper for the rural Panhandle: 34 Rural Texas Strong awards worth about $66.5 million, about $124.5 million in water grant requests, and right of way for Loop 335 (Health and Human Services Commission, Dec. 22; Texas Water Development Board, read Dec. 22; Texas Transportation Commission, Dec. 16; Texas Farm Bureau, Dec. 23). Get ahead of this: HB 1408 (Vasut) would replace the 10 percent homestead appraisal limit with a 3.5 percent limit on all real property from 2028 if voters approve, as filed (Texas Legislature Online, filed Dec. 8). Corrections: six, among them the Dec. 7 effective date of the comptroller's marketplace rule and the 75 megawatt threshold in Xcel Energy's tariff. Sources: The Texas Tribune, The Texas Dispatch, the Dallas Express, the Texas Farm Bureau, the Public Utility Commission of Texas, the State Office of Administrative Hearings, Xcel Energy, the Senate Local Government and Higher Education committees, the Deaf Smith County Appraisal District, the Baker Institute, the Texas Comptroller's office, the Texas Register, the Texas Municipal League, Amarillo National Bank, the Texas Health and Human Services Commission, the Texas Water Development Board, the Texas Transportation Commission, the Texas Commission on Environmental Quality, the Texas Association of Counties, Randall County, LegiScan, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-26.mp3" length="9048233" type="audio/mpeg"/>
+      <itunes:duration>00:18:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 25, 2026</title>
       <link>https://youtu.be/P1mDb2gPfYw</link>
