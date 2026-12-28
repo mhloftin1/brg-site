@@ -147,7 +147,45 @@
         "21:28 Get ready: Amarillo is about to grow",
         "24:02 Thanks and goodbye"
       ],
-      "youtube": ""
+      "youtube": "https://youtu.be/YndjB1HRIlE"
+    },
+    {
+      "number": 4,
+      "date": "2026-12-28",
+      "title": "Bob Dean on Sales Without Selling, Amarillo and Going Independent in Insurance",
+      "guest": "Bob Dean",
+      "guest_line": "Bob Dean owns an independent insurance agency in Amarillo.",
+      "file": "audio/004-bob-dean.mp3",
+      "bytes": 23722048,
+      "seconds": 2372,
+      "published": "2026-12-28T15:00:00-06:00",
+      "summary": "Matt Loftin sits down with Bob Dean, who owns an independent insurance agency in Amarillo, for the fourth episode recorded at JCSB Studios. The two have known each other since grade school and were neighbors at WT. Bob talks about why sales was never about selling for him, what years in car sales taught him about trust, and what he tells people in Phoenix who have never heard of Amarillo: the burger they had at lunch probably came through here. They compare notes on growing up in Olsen Park and at Tascosa, the towns around Amarillo and why the city is a slow burn worth appreciating. Bob explains why he left a captive carrier this year to open an independent agency, so he could offer clients more than one option, and says November was his best month in insurance. He walks through what the 2024 hail and tornado claims taught Amarillo homeowners about deductibles and roof coverage, and gives his advice for anyone shopping for a policy: look past the premium, read the coverage, and ask whether the state minimum on your auto policy would cover the cars in the parking lot.",
+      "notes": [
+        "0:00 Welcome to JCSB Studios",
+        "0:09 Meet Bob Dean",
+        "0:53 Sales is not selling",
+        "2:20 What car sales taught him",
+        "4:04 Who makes it in sales",
+        "6:16 What has changed in Amarillo, and what hasn't",
+        "8:10 Cost of living, schools and a downtown office",
+        "9:44 Canyon, Bushland and the towns around Amarillo",
+        "11:45 Everything pretty is buried in the ground",
+        "12:56 Growth, and what the country gets from Amarillo",
+        "14:45 Growing up at Tascosa",
+        "17:26 Football, tennis and kids' sports",
+        "19:54 Why he went independent",
+        "22:15 Giving clients options",
+        "24:00 Commercial insurance and a record November",
+        "25:17 Why decisions are speeding up",
+        "27:10 What clients were not told, and earned premium",
+        "30:02 Hail, wood roofs and Olsen Park",
+        "32:11 2024: the tornado and the hail claims",
+        "34:20 Deductibles and buy-downs",
+        "35:19 Advice for anyone shopping for insurance",
+        "37:40 Auto minimums in Texas",
+        "38:11 Cars, and goodbye"
+      ],
+      "youtube": "https://youtu.be/eaz7ZC-Kq3A"
     }
   ]
 }
