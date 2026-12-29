@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Mon, 28 Dec 2026 05:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 29, 2026</title>
+      <link>https://youtu.be/aj8oPkW-gfs</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 04:55:00 -0600</pubDate>
+      <description>About thirty data center bills are filed, including Sen. Joan Huffman's plan to end the sales tax exemption (The Dallas Morning News, Dec 28). The comptroller's fiscal notes put local losses from three new sales tax rules at about $644 million in fiscal 2027 (The Texas Dispatch, Dec 28). A new state grant for AI and telehealth in rural hospitals lists up to $150 million; applications due Feb 2 (The Texas Dispatch, Dec 28). The Potter County jail held 585 inmates against a capacity of 599 (High Plains Pundit, Dec 28). Nim Kidd stays as Texas emergency management chief under Gov.-elect Gina Hinojosa (The Texas Tribune, Dec 28). Get ahead of this: SB 354 by Sen. Charles Perry, on deadlines in water and sewer utility cases, as filed (Texas Legislature Online, filed Nov 12). Sources: The Dallas Morning News, The Texas Dispatch, The Texas Tribune, High Plains Pundit, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-29.mp3" length="2416893" type="audio/mpeg"/>
+      <itunes:duration>00:05:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 28, 2026</title>
       <link>https://bowierg.com/podcast/#ep-2026-12-28</link>
