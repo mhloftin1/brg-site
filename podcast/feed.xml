@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Wed, 30 Dec 2026 04:55:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:53:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, December 31, 2026</title>
+      <link>https://youtu.be/PGhZiMu3cwg</link>
+      <guid isPermaLink="false">bowierg-lege-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 04:53:00 -0600</pubDate>
+      <description>Today: Fermi America and the Texas Tech University System sign an amended Project Matador ground lease that drops the Dec. 31 notice to proceed date, with a 605 MW sublease to an unnamed hyperscaler (KAMR, Dec. 30; The Inference, Dec. 30). The PUC files its first data center energy and water survey: 171 facilities, 5,880 MW in 2025, 32,274 MW expected by 2030 (Public Utility Commission, Dec. 30). The Senate Water, Agriculture and Rural Affairs Committee recommends data center water reporting and low-water cooling (interim report, Dec. 1). The data center sales tax exemption is about 5 percent of state sales tax breaks, about $2.6 billion in fiscal 2027 (The Texan, Dec. 30). Lubbock's data center pause needs at least six votes on Jan. 12 (KTTZ, Dec. 11). The Southwest Power Pool's draft plan recommends a Tecovas to Woodward 765 kV line (SPP, Nov. 16 draft). Get ahead of this: HB 1408 (Vasut), as filed, a 3.5 percent appraisal cap on all real property from 2028 if voters approve HJR 86, as the 20 percent non-homestead cap expires tonight (Texas Legislature Online; The Texas Dispatch, Dec. 23). Sources: KAMR, The Inference, The Texan, KTTZ, The Texas Dispatch, Public Utility Commission of Texas, Senate Committee on Water, Agriculture and Rural Affairs, Southwest Power Pool, Texas Commission on Environmental Quality, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2026-12-31.mp3" length="2590137" type="audio/mpeg"/>
+      <itunes:duration>00:05:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 30, 2026</title>
       <link>https://youtu.be/7jyGNzCNkPA</link>
