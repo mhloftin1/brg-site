@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Thu, 31 Dec 2026 04:53:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:57:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief, January 1, 2027</title>
+      <link>https://youtu.be/xSZ8T7DvtlE</link>
+      <guid isPermaLink="false">bowierg-lege-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 04:57:00 -0600</pubDate>
+      <description>Potter County's new commissioners court, led by Judge Michelle Eggleston, takes office (KAMR, Dec 30). Xcel Energy asks to move its Potter to Beckham line case back 33 days after missing notice to five utilities (Public Utility Commission filing, Dec 31). Groundwater districts must adopt 50-year aquifer goals by Jan 5 (Texas Water Development Board; Panhandle groundwater management area report). Texas Tech's health sciences center asks for a $100 million Amarillo Workforce Development Center and West Texas A&amp;M asks $22.2 million more (budget requests, Oct 2026). The 20 percent appraisal cap on non-homestead property expired Dec 31 (The Texas Dispatch, Dec 23). Get ahead of this: HB 991 (Linda Garcia) on automatic enrollment of county employees in deferred compensation plans, as filed (Texas Legislature Online, filed Nov 9). Sources: KAMR, The Texas Dispatch, Public Utility Commission of Texas, Texas Water Development Board, Groundwater Management Area 1, Texas Tech University Health Sciences Center, West Texas A&amp;M University, Seventh Court of Appeals, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2027-01-01.mp3" length="2448239" type="audio/mpeg"/>
+      <itunes:duration>00:05:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, December 31, 2026</title>
       <link>https://youtu.be/PGhZiMu3cwg</link>
