@@ -30,7 +30,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Fri, 01 Jan 2027 04:57:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:58:00 -0600</lastBuildDate>
+    <item>
+      <title>Panhandle Legislative Brief: Week in Review, January 2, 2027</title>
+      <link>https://youtu.be/OYMWltsQDtM</link>
+      <guid isPermaLink="false">bowierg-lege-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 04:58:00 -0600</pubDate>
+      <description>This week: Fermi America and the Texas Tech University System signed an amended Project Matador ground lease that removes the Dec 31 deadline; the first customer can end its 605 megawatt sublease if terms are not agreed by March 31 (KAMR, Dec 30; The Inference, Dec 30; StreetInsider, Dec 30; Fermi filing with the Securities and Exchange Commission, Dec 30; Amarillo Ledger). Xcel Energy's build-out is arriving one case at a time: a second 765 kilovolt line recommended from Tecovas, five House bills on big lines, a schedule change in the Potter to Beckham case, new line cases at Claude and near Bovina, a solar rider and a rate case in late 2027 (Southwest Power Pool plan, Nov 16; The Texas Dispatch, Dec 29; Public Utility Commission filings, Oct 21 to Dec 31). Water on a deadline: Greenbelt Lake at 4 percent, 14 treatment notices from the Red River Authority, the first state survey of data center water use, and groundwater goals due Jan 5 (Texas Water Development Board, Dec 29; Red River Authority, Dec 29; Public Utility Commission, Dec 30; Senate water committee, Dec 1; groundwater management area reports). New officeholders, old ledgers: Potter County's new court, the expired appraisal cap, a $644 million local cost from three sales tax rules, senior homestead figures, a paused Amarillo packing plant and a Bell Textron abatement notice (KAMR, Dec 30; The Texas Dispatch, Dec 23 and Dec 28; Senate Local Government Committee, Dec 21; DTN and Meat+Poultry, Dec 31; City of Amarillo notice, Dec 11). Get ahead of this, for the week: SB 120 (Menéndez) would repeal the core of 2023's HB 2127 on state preemption of city and county rules, as filed (Texas Legislature Online, filed Nov 9). Sources: KAMR, Amarillo Ledger, The Inference, StreetInsider, The Texas Dispatch, The Texas Tribune, The Dallas Morning News, High Plains Pundit, DTN, Meat+Poultry, KTTZ, The Bluebonnet Express, Securities and Exchange Commission, Public Utility Commission of Texas, Southwest Power Pool, Texas Commission on Environmental Quality, Texas Water Development Board, Red River Authority, Panhandle groundwater management areas, Senate Water and Local Government committees, Texas Comptroller, City of Amarillo, Randall County, Texas Legislature Online. Narrated with an AI voice from a script written at Bowie Research Group.</description>
+      <enclosure url="https://bowierg.com/podcast/audio/2027-01-02.mp3" length="9008527" type="audio/mpeg"/>
+      <itunes:duration>00:18:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panhandle Legislative Brief, January 1, 2027</title>
       <link>https://youtu.be/xSZ8T7DvtlE</link>
